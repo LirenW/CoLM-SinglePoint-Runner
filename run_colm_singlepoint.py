@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
 CoLM单点模拟运行脚本
-Community Land Model Single Point Runner
+Common Land Model Single Point Runner
 
-这个脚本用于管理和运行CoLM（Community Land Model）单点模拟实验。
+这个脚本用于管理和运行CoLM（Common Land Model）单点模拟实验。
 它提供了从配置文件生成、模型编译、初始化到运行和结果合并的完整工作流程。
 
 主要功能：
@@ -13,7 +13,7 @@ Community Land Model Single Point Runner
 4. 在HPC集群上运行模型（支持自动选择空闲节点）
 5. 合并模型输出文件
 
-This script is used to manage and run Community Land Model (CoLM) single-point simulation experiments.
+This script is used to manage and run Common Land Model (CoLM) single-point simulation experiments.
 It provides a complete workflow from configuration file generation, model compilation, initialization to running and results merging.
 
 Main functions:
