@@ -1,0 +1,15 @@
+[EXP.common]
+DEF_HIST_FREQ = "HOURLY"
+DEF_dir_output = "/ddn_lustre/weiliren/colm_hires/Control_ED2site_V01"
+"DEF_simulation_time%start_year" = 2007
+# "DEF_simulation_time%start_sec"  = 0
+"DEF_simulation_time%end_year" = 2024
+"DEF_simulation_time%end_month" = 12
+"DEF_simulation_time%end_day" = 31
+"DEF_simulation_time%end_sec" = 82800
+"DEF_simulation_time%spinup_year" = 2007
+DEF_VEG_SNOW = ".true."
+
+[EXP.AK06]
+site_name = "AK06"
+landdata_path = "/ddn_lustre/weiliren/data/ED2_site_surf_modified/AK06"

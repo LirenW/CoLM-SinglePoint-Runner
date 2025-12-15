@@ -1,0 +1,63 @@
+&nl_colm
+
+! Author: Shupeng Zhang 
+! Description : an example for SinglePoint with all surface data from database instead of observations.
+
+   DEF_CASE_NAME = 'Site_OA'
+   
+   SITE_lon_location = -106.19
+   SITE_lat_location = 53.63
+
+   USE_SITE_pctpfts         = .false.
+   USE_SITE_pctcrop         = .false.
+   USE_SITE_htop            = .true.
+   USE_SITE_LAI             = .true.
+   USE_SITE_lakedepth       = .true.
+   USE_SITE_soilreflectance = .true.
+   USE_SITE_soilparameters  = .true.
+   USE_SITE_topography      = .true.
+
+   DEF_simulation_time%greenwich    = .TRUE.
+   DEF_simulation_time%start_year   = 2007
+   DEF_simulation_time%start_month  = 1
+   DEF_simulation_time%start_day    = 1
+   DEF_simulation_time%start_sec    = 1800
+   DEF_simulation_time%end_year     = 2011
+   DEF_simulation_time%end_month    = 12
+   DEF_simulation_time%end_day      = 31
+   DEF_simulation_time%end_sec      = 84600
+   DEF_simulation_time%spinup_year  = 2007
+   DEF_simulation_time%spinup_month = 1
+   DEF_simulation_time%spinup_day   = 365
+   DEF_simulation_time%spinup_sec   = 86400
+
+   DEF_simulation_time%timestep     = 1800.
+
+   DEF_dir_rawdata = '/'
+   DEF_dir_runtime = '/ddn_lustre/weiliren/data/CoLMruntime/'
+   DEF_dir_output  = '/ddn_lustre/weiliren/colm_hires/Control_Output'
+
+   ! LAI setting
+   DEF_LAI_MONTHLY = .true.
+   DEF_LAI_CHANGE_YEARLY = .true.
+
+   ! SNICAR setting
+   DEF_USE_SNICAR = .true.
+   DEF_Interception_scheme = 1
+
+   DEF_VEG_SNOW = .true.
+
+   ! ----- forcing -----
+   ! Options :
+   ! PRINCETON | GSWP3   | QIAN  | CRUNCEPV4 | CRUNCEPV7 | ERA5LAND | ERA5  |  MSWX
+   ! WFDE5     | CRUJRA  | WFDEI | JRA55     | GDAS      | CMFD     | POINT |  JRA3Q
+   DEF_forcing_namelist = '/ddn_lustre/weiliren/colm_hires/CoLM202X_2412_CTL/run/forcing/OA_GSWP3.nml'
+   
+   ! ----- history -----
+   DEF_WRST_FREQ = 'MONTHLY' ! write restart file frequency: HOURLY/DAILY/MONTHLY/YEARLY
+   DEF_HIST_FREQ = 'HOURLY' ! write history file frequency: HOURLY/DAILY/MONTHLY/YEARLY
+   DEF_HIST_groupby = 'MONTH' ! history in one file: DAY/MONTH/YEAR
+
+   DEF_hist_vars_out_default = .true.
+
+/
